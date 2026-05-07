@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sports Logo Guessing Game</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="game-container">
+    <h1>🏆 Sports Logo Guessing Game</h1>
+
+    <div class="score">
+      Score: <span id="score">0</span>
+    </div>
+
+    <div class="image-container">
+      <img id="logo-image" src="" alt="Logo">
+    </div>
+
+    <div class="message" id="message"></div>
+
+    <div class="input-group">
+      <input 
+        type="text" 
+        id="guess-input" 
+        placeholder="Enter team name..."
+      />
+
+      <button id="submit-btn">Guess</button>
+    </div>
+
+    <div class="controls">
+      <button class="reveal" id="reveal-btn">Reveal</button>
+      <button class="next" id="next-btn">Next Logo</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
